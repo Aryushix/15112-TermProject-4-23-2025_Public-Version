@@ -1,0 +1,12 @@
+Below the dashed line, for each group member, clearly specify which sections of 
+the code are predominantly your own original contributions, as described in
+the TP document: 
+https://www.cs.cmu.edu/~112/notes/term-project-and-hack112.html#personal-contributions
+
+Example: 
+
+bwoo2
+- I wrote everything + cited what I pulled
+- minimax was funky so had to look up a tutorial
+- learned the lambda from class thank you Professor Taylor
+------------------------------------>

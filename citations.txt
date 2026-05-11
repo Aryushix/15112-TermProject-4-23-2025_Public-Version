@@ -1,0 +1,19 @@
+Below the dashed line, include easily understandable and verifiable 
+citations to all the major sources you used for your project, as described
+in the TP document: 
+https://www.cs.cmu.edu/~112/notes/term-project-and-hack112.html#tp-policies
+
+In addition, your code must also include citations directly in the code that 
+make it clear where you use code that is partly or entirely not of your 
+original design, and what the source is for that code.
+------------------------------------>
+
+#how to play gomoku
+https://tictactoefree.com/tips/how-to-win-gomoku
+#code sources
+https://academy.cs.cmu.edu/notes/9060
+https://www.datacamp.com/tutorial/minimax-algorithm-for-ai-in-python
+
+#ChatGPT for debugging misspelled work
+prompt
+Debug the code above
